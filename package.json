@@ -1,6 +1,6 @@
 {
   "name": "micromark-extension-math-single",
-  "version": "3.1.0",
+  "version": "1.0.0",
   "description": "micromark extension to support math (`$C_L$`)",
   "license": "MIT",
   "keywords": [
@@ -13,16 +13,7 @@
     "markdown",
     "unified"
   ],
-  "repository": "micromark/micromark-extension-math",
-  "bugs": "https://github.com/micromark/micromark-extension-math/issues",
-  "funding": {
-    "type": "opencollective",
-    "url": "https://opencollective.com/unified"
-  },
-  "author": "Titus Wormer <tituswormer@gmail.com> (https://wooorm.com)",
-  "contributors": [
-    "Titus Wormer <tituswormer@gmail.com> (https://wooorm.com)"
-  ],
+  "author": "czuouo <chen.zhuo@mathos.ai>",
   "sideEffects": false,
   "type": "module",
   "exports": {
