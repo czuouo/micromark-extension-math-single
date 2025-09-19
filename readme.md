@@ -1,14 +1,11 @@
-# micromark-extension-math
+# micromark-extension-math-single
 
-[![Build][build-badge]][build]
-[![Coverage][coverage-badge]][coverage]
-[![Downloads][downloads-badge]][downloads]
-[![Size][size-badge]][size]
-[![Sponsors][sponsors-badge]][collective]
-[![Backers][backers-badge]][collective]
-[![Chat][chat-badge]][chat]
+[![npm version](https://badge.fury.io/js/micromark-extension-math-single.svg)](https://badge.fury.io/js/micromark-extension-math-single)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 [micromark][] extensions to support math (`$C_L$`).
+
+> **Note**: This is a modified version of the original [`micromark-extension-math`](https://github.com/micromark/micromark-extension-math) package with custom enhancements. If you need the original functionality, please use the original package.
 
 ## Contents
 
@@ -65,20 +62,20 @@ In Node.js (version 16+), install with [npm][]:
 [npm][]:
 
 ```sh
-npm install micromark-extension-math
+npm install micromark-extension-math-single
 ```
 
 In Deno with [`esm.sh`][esmsh]:
 
 ```js
-import {math, mathHtml} from 'https://esm.sh/micromark-extension-math@3'
+import {math, mathHtml} from 'https://esm.sh/micromark-extension-math-single@1'
 ```
 
 In browsers with [`esm.sh`][esmsh]:
 
 ```html
 <script type="module">
-  import {math, mathHtml} from 'https://esm.sh/micromark-extension-math@3?bundle'
+  import {math, mathHtml} from 'https://esm.sh/micromark-extension-math-single@1?bundle'
 </script>
 ```
 
@@ -99,7 +96,7 @@ $$
 ```js
 import fs from 'node:fs/promises'
 import {micromark} from 'micromark'
-import {math, mathHtml} from 'micromark-extension-math'
+import {math, mathHtml} from 'micromark-extension-math-single'
 
 const output = micromark(await fs.readFile('example.md'), {
   extensions: [math()],
@@ -352,35 +349,12 @@ abide by its terms.
 
 ## License
 
-[MIT][license] © [Titus Wormer][author]
+[MIT][license] © [czuouo](https://github.com/czuouo)
+
+Original work © [Titus Wormer][author]
 
 <!-- Definitions -->
 
-[build-badge]: https://github.com/micromark/micromark-extension-math/workflows/main/badge.svg
-
-[build]: https://github.com/micromark/micromark-extension-math/actions
-
-[coverage-badge]: https://img.shields.io/codecov/c/github/micromark/micromark-extension-math.svg
-
-[coverage]: https://codecov.io/github/micromark/micromark-extension-math
-
-[downloads-badge]: https://img.shields.io/npm/dm/micromark-extension-math.svg
-
-[downloads]: https://www.npmjs.com/package/micromark-extension-math
-
-[size-badge]: https://img.shields.io/badge/dynamic/json?label=minzipped%20size&query=$.size.compressedSize&url=https://deno.bundlejs.com/?q=micromark-extension-math
-
-[size]: https://bundlejs.com/?q=micromark-extension-math
-
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
-
-[backers-badge]: https://opencollective.com/unified/backers/badge.svg
-
-[collective]: https://opencollective.com/unified
-
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
-
-[chat]: https://github.com/micromark/micromark/discussions
 
 [npm]: https://docs.npmjs.com/cli/install
 
