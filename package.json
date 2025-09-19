@@ -13,6 +13,12 @@
     "markdown",
     "unified"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/czuouo/micromark-extension-math-single.git"
+  },
+  "bugs": "https://github.com/czuouo/micromark-extension-math-single/issues",
+  "homepage": "https://github.com/czuouo/micromark-extension-math-single#readme",
   "author": "czuouo <chen.zhuo@mathos.ai>",
   "sideEffects": false,
   "type": "module",
